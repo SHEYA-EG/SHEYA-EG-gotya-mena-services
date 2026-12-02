@@ -1,0 +1,321 @@
+{
+ "lang": "en",
+ "dir": "ltr",
+ "title": "Our 27 systems, AI and connections | Gotya MENA",
+ "meta_desc": "27 done-for-you systems, the AI behind them and the channels they connect: WhatsApp, Instagram, Facebook, email, SMS and calls, plus lead forms and posts on TikTok and LinkedIn.",
+ "og_desc": "27 done-for-you systems, the AI behind them and every channel they connect to.",
+ "skip": "Skip to content",
+ "nav_main": "Main",
+ "logo_home": "Gotya MENA home",
+ "nav_systems": "Systems",
+ "nav_ai": "AI",
+ "nav_conn": "Connections",
+ "nav_faq": "FAQ",
+ "nav_home": "Home",
+ "book": "Book a free consultation",
+ "menu": "Menu",
+ "close": "Close",
+ "switch_label": "العربية",
+ "hero_h": "27 systems that answer, follow up, book and bring customers back",
+ "hero_p": "Each system is set up, tested and run by our team, and connected to the channels your customers already use: WhatsApp, Instagram, Facebook, email, text messages and phone calls, plus lead forms and posts on TikTok and LinkedIn.",
+ "hero_cta2": "See every connection",
+ "hero_counts": "9|core systems||7|AI systems||11|growth and operations systems",
+ "hero_fig_label": "Illustration: messages from WhatsApp, Instagram, Facebook, phone calls, email, website chat and lead forms arrive in one Gotya inbox, where each one is answered, booked or passed to your team.",
+ "inbox_h": "One inbox",
+ "inbox_items": "Missed call|A text goes back automatically||Instagram DM|Answered, appointment booked||Facebook lead form|Reply sent, lead saved||New Google review|Reply drafted for your approval",
+ "inbox_note": "Example",
+ "sys_h": "All 27 systems",
+ "g_core": "Core",
+ "g_ai": "AI",
+ "g_growth": "Growth and operations",
+ "how": "How it works",
+ "inc": "What's included",
+ "best": "Best for",
+ "result": "What you get",
+ "works": "Usually runs on",
+ "details": "Details",
+ "channels_note": "These are the usual channels. We choose the right ones for your business with you. Systems that reply in Arabic are tested in Arabic on your account before launch.",
+ "ai_h": "What the AI does",
+ "ai_lede": "Seven of our systems use AI to reply, call, book and report. Each one learns your services, hours and policies, writes in your brand's tone and hands anything it can't handle to your team.",
+ "ai_example": "Sample setup (made-up business)",
+ "ai_example_note": "The businesses, names and prices in these examples are made up, to show how each system looks once it is set up. Yours is set up with your own services, hours, prices and tone. We test Arabic replies and Arabic calls on your account before launch.",
+ "ai_customer": "Customer",
+ "ai_assistant": "Assistant",
+ "ai_result": "Result",
+ "ai_rules_h": "How the AI works for your business",
+ "ai_rules": "It answers from the information you give it: your services, hours, prices and policies.|It writes and speaks in your brand's tone.|It hands the conversation to your team, with the full history, when it can't help or a customer asks for a person.|Urgent calls can be transferred to your team.|Review replies wait for your approval before they are posted, unless you choose automatic replies for some reviews.|Marketing messages, and any WhatsApp message it starts, go only to people who explicitly agreed to receive them.",
+ "conn_h": "Everything we can connect",
+ "conn_lede": "Your systems run on one CRM that connects to the apps and channels below. Messages from the first group land in one inbox, and many of these connections can start an automation.",
+ "conn_groups": [
+  [
+   "Messages and calls in one inbox",
+   "WhatsApp|Two-way messages. You can often keep using the WhatsApp Business app on your phone with the same number, though some app features are turned off, including group chats, broadcast lists and calls, and one number can be connected per account.||Instagram|Direct messages, and comments on posts you publish through our scheduler.||Facebook|Messenger chats, and comments on posts you publish through our scheduler.||TikTok|Direct messages and comments, currently only for TikTok Business accounts registered in the US.||Text messages (SMS)|Two-way texting.||Phone calls|Calls, call answering, call summaries and transcripts, on a number connected through our platform. Numbers aren't available in every country.||Email|Gmail and Outlook inboxes, or sending from your own domain.||Website chat|A chat button on your website, including live chat with your team."
+  ],
+  [
+   "Social posting and scheduling",
+   "Facebook|Posts, scheduled from one calendar.||Instagram|Posts, scheduled from one calendar.||TikTok|Videos, scheduled from one calendar.||LinkedIn|Posts for your LinkedIn page.||YouTube|Videos.||Threads|Posts.||Pinterest|Pins.||Google Business Profile|Updates on your Google listing.||Bluesky|Posts."
+  ],
+  [
+   "Lead forms and ads",
+   "Facebook and Instagram lead ads|Form leads go straight into your CRM and start follow-up.||TikTok lead ads|Form leads go straight into your CRM.||LinkedIn Lead Gen Forms|Form leads go straight into your CRM.||Google, Meta and LinkedIn ads|Managed from one place.||Website forms and surveys|Built into your website and funnels."
+  ],
+  [
+   "Reviews",
+   "Google reviews|New reviews arrive in your inbox, and you can reply from there.||Facebook reviews|Replies suggested by AI."
+  ],
+  [
+   "Calendars and meetings",
+   "Google Calendar|Syncs with your calendar, so nobody books over your existing plans.||Outlook Calendar|Syncs with your calendar.||Zoom|A meeting link added to bookings for online meetings.||Google Meet|A meeting link added to bookings for online meetings."
+  ],
+  [
+   "Payments",
+   "Stripe|Invoices, payment links and order forms.||PayPal|Invoices, payment links and order forms.||Authorize.Net, NMI, Razorpay and Adyen|Other payment gateways, depending on your country."
+  ],
+  [
+   "Online stores",
+   "Shopify|Orders and customers sync, and abandoned checkouts start a follow-up to customers who explicitly agreed to hear from you.||WooCommerce|Store data syncs with your CRM."
+  ],
+  [
+   "Everything else",
+   "Zapier|Connects thousands of other apps.||Webhooks and API|For custom connections to your own systems."
+  ]
+ ],
+ "conn_ai_h": "Where the AI can work",
+ "conn_ai_rows": "AI Conversation Assistant and AI Appointment Setter|Text messages, WhatsApp, Instagram, Facebook Messenger, email and website chat, and TikTok for US-registered accounts||AI Voice Receptionist|Phone calls, on a number connected through our platform. We test Arabic calls on your number before launch.||AI Review & Reputation Assistant|Google and Facebook reviews||AI Reporting Assistant|Your dashboard, with a weekly report by email",
+ "conn_note": "Connections run through our CRM platform. Some need your own business account and the platform's approval, such as WhatsApp Business or TikTok for Business. What's available depends on your country, including phone numbers, text messaging and payment providers, and some platforms charge their own fees, such as WhatsApp's message fees. Checked on 1 December 2026. Product names belong to their owners.",
+ "faq_h": "Questions",
+ "faq": [
+  [
+   "Do I need all 27 systems?",
+   "No. When we talk, we look at where customers are slipping away, then recommend the core, AI-powered and growth systems that move your goals first. Most businesses only need a handful."
+  ],
+  [
+   "Which channels can you connect?",
+   "For conversations: WhatsApp, Instagram, Facebook, email, text messages, phone calls and website chat, and TikTok messages for US-registered business accounts. For lead forms and posts: TikTok and LinkedIn. For posts: YouTube, Threads, Pinterest and Google Business Profile. Plus calendars, payments, online stores and thousands of other apps through Zapier. The full list is in the Connections section above."
+  ],
+  [
+   "Can I keep my current WhatsApp number?",
+   "In many countries, yes. You can keep using the WhatsApp Business app on your phone while the same number is connected to your inbox, though some app features are turned off, including group chats, broadcast lists and calls, and one number can be connected per account. It isn't available everywhere, so we check it for your country before setup."
+  ],
+  [
+   "Who sets it up and runs it?",
+   "We do. Every system is built, connected and managed for you. We set it up with you, test it, take it live and support it after launch."
+  ],
+  [
+   "What happens when a customer asks something the assistant can't answer?",
+   "It hands the conversation to your team, with the full history attached, and alerts the right person."
+  ],
+  [
+   "Will you message people who never agreed to hear from me?",
+   "Not for marketing. Our systems reply to people who contacted you first, such as a text back after a missed call, and reminders go to people who booked with you. Marketing messages, and any WhatsApp message you start, go only to people who explicitly agreed to receive them."
+  ]
+ ],
+ "cta_h": "See which systems fit your business",
+ "cta_p": "The consultation is free, and you try one of our systems on the call before you decide.",
+ "foot_desc": "Done-for-you systems that capture, follow up with, book and keep customers.",
+ "foot_explore": "Explore",
+ "foot_talk": "Talk to us",
+ "foot_home": "Home page",
+ "copyright": "© 2026 Gotya Systems. Other product and company names belong to their owners.",
+ "tagline": "We've got your back",
+ "ch": {
+  "phone": "Phone calls",
+  "sms": "Text messages",
+  "wa": "WhatsApp",
+  "ig": "Instagram",
+  "fb": "Facebook",
+  "tt": "TikTok",
+  "li": "LinkedIn",
+  "email": "Email",
+  "chat": "Website chat",
+  "cal": "Google and Outlook calendars",
+  "meet": "Zoom and Google Meet",
+  "reviews": "Google and Facebook reviews",
+  "forms": "Lead forms and ads",
+  "pay": "Online payments",
+  "store": "Shopify and WooCommerce",
+  "crm": "Your CRM",
+  "greviews": "Google reviews",
+  "tt_ads": "TikTok lead ads",
+  "li_forms": "LinkedIn Lead Gen Forms"
+ },
+ "ai_ex": {
+  "10": {
+   "ctx": "Lilac Lane Salon, Maadi, Cairo. A cancellation by text.",
+   "lines": "cf|Sorry, I can't make it tomorrow at 4 for my blow-dry.||a|No problem, Yara. I'm Lilac Lane Salon's AI assistant. Mona can do your blow-dry on Thursday at 4:00 pm or Saturday at 11:00 am. Which works better?||cf|Saturday please||a|Done. You're booked with Mona on Saturday at 11:00 am (EGP 450). We'll send a reminder on Friday.",
+   "res": "The slot was rebooked in two minutes, and Lilac Lane's calendar was updated without anyone picking up the phone."
+  },
+  "11": {
+   "ctx": "Rifq Veterinary Clinic, Al Barsha, Dubai. An Instagram message at 11:40 pm.",
+   "lines": "c|Do you see cats on Fridays? Luna needs her yearly check-up and vaccines.||a|Hi, I'm Rifq Veterinary Clinic's AI assistant. Yes, Dr. Hala sees cats on Fridays from 10 am to 6 pm. A check-up with vaccines is AED 320. Shall I book the first Friday slot for Luna?||c|Yes please||a|Booked: Friday at 10:00 am with Dr. Hala at Rifq, Al Barsha. Please bring Luna's vaccination card. We'll remind you on Thursday.",
+   "res": "Answered at 11:40 pm from Rifq's own price list and hours, booked, and saved to Luna's record."
+  },
+  "12": {
+   "ctx": "Wajd Dental Clinic, Al Khuwair, Muscat. A phone call at 8:15 pm.",
+   "lines": "c|Hi, I have a toothache on the left side. Can someone see me tomorrow?||a|Good evening, Wajd Dental Clinic. You're speaking with our AI assistant. I'm sorry you're in pain. Dr. Hany has an urgent slot tomorrow at 9:30 am or 1:00 pm. Which suits you?||c|9:30||a|You're booked for 9:30 tomorrow with Dr. Hany. The urgent consultation is OMR 15. Please arrive 10 minutes early.",
+   "res": "The call was answered after hours and booked, and a summary and transcript were saved to the patient's record."
+  },
+  "13": {
+   "ctx": "Rakb Motors, Al Malqa, Riyadh. A website inquiry from someone who asked to be contacted on WhatsApp.",
+   "lines": "a|Hi Abdullah, I'm Rakb Motors' AI assistant. Thanks for asking about the 7-seat SUV. Is it for you or the family, and when are you planning to buy?||c|For the family, within a month||a|Great. Would you like a test drive at our Al Malqa showroom? Tuesday at 5:00 pm or Wednesday at 6:00 pm are free.||c|Tuesday||a|Booked for Tuesday at 5:00 pm. Fahad from our sales team will have the car ready for you.",
+   "res": "A qualified test drive was booked minutes after the inquiry, with Abdullah's answers passed to Fahad."
+  },
+  "14": {
+   "ctx": "Saffana Skin Clinic, Al Olaya, Riyadh. A 2:00 pm facial slot opens today and is offered to clients who joined the waitlist.",
+   "lines": "a|Hi Nour, I'm Saffana Skin Clinic's AI assistant. You're on our waitlist for a facial, and a 2:00 pm spot with Dr. Rasha just opened today (SAR 450). Reply YES to take it, or STOP to leave the waitlist.||cf|YES||a|It's yours, Nour. See you today at 2:00 pm with Dr. Rasha.",
+   "res": "The first person on the waitlist to reply got the slot, and the others were told it was taken."
+  },
+  "15": {
+   "ctx": "Afiya Medical Center, Smouha, Alexandria. A new 5-star Google review.",
+   "lines": "cf|Great service. Dr. Samir explained my treatment plan clearly and the wait was short.||a|Thank you, Heba. We're glad your visit went well, and we'll share your kind words with Dr. Samir and the team at Afiya Medical Center.",
+   "res": "The reply waited for the clinic manager's approval before it was posted. Negative feedback alerts the team straight away."
+  },
+  "16": {
+   "ctx": "Sanad Physiotherapy, Jabriya, Kuwait. An AI summary of the week's dashboard.",
+   "lines": "a|This week at Sanad Physiotherapy: 42 new leads, 18 bookings, 3 no-shows rebooked and 6 new Google reviews. Most missed calls came on Saturday after 6 pm. Suggestion: turn on call answering for Saturday evenings.",
+   "res": "A short summary that the owner, Dr. Bader, reads in a minute, with one practical next step."
+  }
+ },
+ "who_b": "Automated message",
+ "who_t": "Your team",
+ "who_n": "Alert to your team",
+ "who_on": "{w} on {c}",
+ "prev": "Previous",
+ "next": "Next",
+ "prev_label": "Previous system",
+ "next_label": "Next system",
+ "ex_ai_note": "We test Arabic replies and Arabic calls on your account before launch.",
+ "who_cf": "Customer",
+ "w_hi": "Welcome",
+ "w_hi_name": "Welcome, {name}",
+ "cd_label": "Your onboarding call starts in",
+ "cd_d": "days",
+ "cd_h": "hours",
+ "cd_m": "minutes",
+ "cd_when": "{when}, your local time",
+ "cd_now": "It's time for your onboarding call.",
+ "set_add": "Add your call time",
+ "set_change": "Change your call time",
+ "set_label": "Date and time of your call",
+ "set_save": "Save",
+ "set_clear": "Clear saved details",
+ "set_note": "Your name and call time are saved on this device only.",
+ "set_bad": "Enter a future date and time within the next 120 days.",
+ "cl_h": "My call list",
+ "cl_lede": "The systems and AI agents you want to talk about with us. Saved on this device only.",
+ "cl_empty": "Your list is empty. Press + on any system or AI agent above, or open a system and choose \"Add to my call list\".",
+ "cl_add": "Add to my call list",
+ "cl_rm_btn": "Remove from my call list",
+ "cl_added": "Added to your call list",
+ "cl_removed": "Removed from your call list",
+ "cl_remove": "Remove",
+ "cl_remove_label": "Remove {name} from my call list",
+ "cl_copy": "Copy list",
+ "cl_copied": "List copied. Paste it into a message or keep it for the call.",
+ "cl_copy_fail": "Couldn't copy here. Take a screenshot to keep your list.",
+ "cl_copy_title": "My call list, Gotya MENA",
+ "call_h": "What happens on the onboarding call",
+ "call_steps": [
+  [
+   "We learn how your business runs",
+   "Your services, prices and opening hours, and where customers reach you today: calls, WhatsApp, Instagram and your website."
+  ],
+  [
+   "We choose your first systems",
+   "We go through your call list together and start with the systems that move your goals first. You don't need all 27."
+  ],
+  [
+   "We agree the setup plan",
+   "Which channels we connect, who on your team gets alerts, and when you go live. Everything is set up with you and tested before launch."
+  ]
+ ],
+ "ready_h": "Have these ready",
+ "ready_items": [
+  "Your services and prices",
+  "Your opening hours and booking rules, such as your cancellation policy",
+  "Access to the accounts you want connected: your WhatsApp Business number, Instagram, Facebook page and Google Business Profile",
+  "Your call list from this page"
+ ],
+ "cd_forms": {
+  "d": [
+   "days",
+   "day",
+   "days",
+   "days",
+   "days",
+   "days"
+  ],
+  "h": [
+   "hours",
+   "hour",
+   "hours",
+   "hours",
+   "hours",
+   "hours"
+  ],
+  "m": [
+   "minutes",
+   "minute",
+   "minutes",
+   "minutes",
+   "minutes",
+   "minutes"
+  ]
+ },
+ "cl_box_label": "Add {name} to my call list",
+ "cl_send": "Send my list to our team",
+ "cl_sending": "Sending your list…",
+ "cl_sent": "Sent to our team.",
+ "cl_send_fail": "Couldn't send your list. Use Copy list and send it to us.",
+ "cd_two_alone": false,
+ "wait_h": "While you wait, see what more you can have",
+ "ag_h": "AI agents we can add for you",
+ "ag_lede": "Beyond the 27 systems: AI agents that post, research, write and build for you.",
+ "ag_lede_js": "Beyond the 27 systems: AI agents that post, research, write and build for you. Press + to add any of them to your call list.",
+ "ag_tag": "AI agent",
+ "ag_num": "AI",
+ "ag_ex": "Example",
+ "ag_note": "The businesses in these examples are made up. Web research uses public pages only, within each website's terms. Some of these agents are new or in early access, so we confirm what is available for your account on the call.",
+ "agents": [
+  {
+   "name": "AI Social Posting Agent",
+   "what": "Writes posts for Instagram, Facebook and your other pages, with images, and publishes them on schedule after you approve them.",
+   "ex": "Hilwa Sweets, Tla'a Al Ali, Amman. Every Sunday the agent drafts three posts about the week's offers, with images. Once the manager approves them, they go out on Monday, Wednesday and Friday."
+  },
+  {
+   "name": "AI Automation Agent",
+   "what": "Starts when something happens, such as a form submission, a missed appointment or the end of a call, then reads the history and does the next steps for you.",
+   "ex": "Coolpath Air Conditioning, Hawalli, Kuwait. When a customer call ends, the agent writes a short summary with the next steps, updates the customer's record and creates a task for the technician."
+  },
+  {
+   "name": "Web Research Agent",
+   "what": "Searches the web and reads public websites for you, then saves what it finds, with its sources, to your CRM.",
+   "ex": "Sutoor Accounting, Business Bay, Dubai. When a company fills in the inquiry form, the agent reads its public website and adds a short brief on its industry and services to the contact before the first call."
+  },
+  {
+   "name": "AI That Learns Your Website",
+   "what": "Reads the pages of your website, up to 4,000 per knowledge base, so your chat and call assistants answer from your own content.",
+   "ex": "Khuzama Family Clinic, Sharjah. The assistant learns the clinic's services and doctors pages, so a question about the pediatrician's working days is answered from Khuzama's own website."
+  },
+  {
+   "name": "Review Reply Agents",
+   "what": "Separate agents for different reviews: a warm one for 5 stars, a calm one for complaints. They reply in the reviewer's language on Google and Facebook, on their own or after your approval.",
+   "ex": "Zaatar Lane Restaurant, Gemmayzeh, Beirut. 5-star reviews get a thank-you within the hour. Replies to 1- and 2-star reviews wait for the manager's approval."
+  },
+  {
+   "name": "AI Page & Website Builder",
+   "what": "Builds landing pages, booking pages, forms and surveys from a short description. We then connect them to your calendar and CRM.",
+   "ex": "Mawqed Cooking Academy, Amman. A page for the new baking course with a sign-up form, built from a few lines and connected to the academy's CRM."
+  },
+  {
+   "name": "Custom AI Agents",
+   "what": "An agent for a routine job in your business, built from plain-language instructions. It runs on a schedule or when something happens, and updates records, creates tasks and starts automations.",
+   "ex": "Sadaf Bay Realty, The Pearl, Doha. Every Monday at 8 am the agent finds last week's leads who haven't had a reply, tags them and creates a follow-up task for each lead's broker."
+  },
+  {
+   "name": "AI Email & Text Writer",
+   "what": "Writes emails and text messages in your tone from a short brief, ready for you to review.",
+   "ex": "Nakhla Home Furniture, Maarif, Casablanca. The agent drafts the monthly email for subscribers who explicitly agreed to receive it, with this month's new pieces and an unsubscribe link, for the team to review."
+  }
+ ]
+}

@@ -1,0 +1,643 @@
+[
+ {
+  "n": 1,
+  "g": "core",
+  "name": "Missed Call Recovery",
+  "tag": "Missed callers get a text back, even when you can't pick up.",
+  "what": "Detects missed, busy and after-hours calls and instantly starts a text conversation, so callers hear back in seconds instead of moving on.",
+  "how": [
+   "A call goes unanswered or arrives after hours.",
+   "Gotya texts the caller within seconds and asks how it can help.",
+   "The conversation lands in your CRM and hot leads alert your team."
+  ],
+  "inc": [
+   "Instant missed-call text-back",
+   "Business-hours and after-hours messages",
+   "Shared conversation inbox",
+   "Team alerts for hot leads"
+  ],
+  "best": "Businesses that miss calls while on jobs, with patients or in meetings.",
+  "result": "Missed callers get a text back within seconds.",
+  "ex": {
+   "ctx": "Masarat Plumbing, Heliopolis, Cairo. A missed call at 7:40 pm, answered by text.",
+   "lines": "b|Hi, this is Masarat Plumbing in Heliopolis. Sorry we missed your call. Is it a leak, a blocked drain or a new fitting? Reply here and we'll arrange a plumber. Home visits start at EGP 350.||c|Kitchen sink leaking under the cabinet. Can someone come tomorrow morning? I'm in Korba.||n|Hot lead in Korba: kitchen sink leak, wants a morning visit. Caller: Hesham, 0100 *** 4471. Assigned to Mahmoud.",
+   "res": "Hesham got a reply 9 seconds after the missed call, and Mahmoud knows to call him first thing tomorrow."
+  }
+ },
+ {
+  "n": 2,
+  "g": "core",
+  "name": "Speed-to-Lead Follow-Up",
+  "tag": "Reply to new leads within seconds of arrival.",
+  "what": "Replies to new leads the moment they arrive from a form, ad, website chat or DM, and keeps following up until they respond.",
+  "how": [
+   "A lead comes in from any source.",
+   "An instant text and email goes out, followed by a timed sequence.",
+   "Your team is notified the moment the lead engages."
+  ],
+  "inc": [
+   "Instant reply across text and email",
+   "Multi-step follow-up sequences",
+   "Lead source tracking",
+   "Engagement alerts"
+  ],
+  "best": "Any business that pays for leads or relies on web inquiries.",
+  "result": "Your reply goes out in seconds and the lead stays warm.",
+  "ex": {
+   "ctx": "Ghaima Home Cleaning, Dubai. A website form at 2:05 pm, answered by text.",
+   "lines": "b|Hi Huda, it's Ghaima Home Cleaning. Thanks for your request for a deep clean of your 2-bedroom apartment in JLT. Deep cleans start at AED 650 and take about 5 hours. Pick a time here: (booking link)||cf|Do you bring your own supplies and a steam cleaner?||t|Yes, our team brings everything, including the steam cleaner. Saturday at 9:00 am is still open. Grace, Ghaima bookings",
+   "res": "Huda had a price and a booking link 40 seconds after sending the form, and Grace answered her question before another company called."
+  }
+ },
+ {
+  "n": 3,
+  "g": "core",
+  "name": "Lead Qualification",
+  "tag": "Spend your time on buyers, not tire-kickers.",
+  "what": "Asks the right questions by text or form, scores each lead on need, timing and fit, and routes qualified leads straight to booking.",
+  "how": [
+   "A new lead answers a few short questions.",
+   "Gotya scores the answers against your criteria.",
+   "Qualified leads get your calendar; others who explicitly agreed to hear from you enter a nurture track."
+  ],
+  "inc": [
+   "Custom qualification questions",
+   "Lead scoring and tagging",
+   "Automatic routing to booking",
+   "Nurture track for not-ready leads who explicitly agreed to hear from you"
+  ],
+  "best": "Businesses with high inquiry volume or long sales cycles.",
+  "result": "Your calendar goes to serious buyers.",
+  "ex": {
+   "ctx": "Qaws Renovation, Riyadh. A new website inquiry, by text.",
+   "lines": "b|Thanks for your inquiry, Youssef. Three quick questions so we send the right engineer: which rooms, when would you like to start, and is your budget under SAR 30,000, SAR 30,000 to 80,000, or over SAR 80,000?||c|Kitchen and two bathrooms, next month, SAR 30,000 to 80,000||b|Thank you. Eng. Faisal handles kitchens and bathrooms in north Riyadh. Book a free site visit with him here: (booking link)",
+   "res": "Youssef is scored as a qualified lead and goes straight to Eng. Faisal's calendar. Leads who aren't ready yet join a nurture track only if they explicitly agreed to hear from Qaws."
+  }
+ },
+ {
+  "n": 4,
+  "g": "core",
+  "name": "Appointment Booking",
+  "tag": "Turn interest into a confirmed time, instantly.",
+  "what": "A self-booking calendar included in every message, synced to your team's availability, with instant confirmation to the customer.",
+  "how": [
+   "A booking link is sent in every conversation.",
+   "The customer picks a slot that fits their schedule.",
+   "Both sides get an instant confirmation."
+  ],
+  "inc": [
+   "Calendar sync and team availability",
+   "Booking links in texts and emails",
+   "Instant confirmations",
+   "Buffer and duration rules"
+  ],
+  "best": "Appointment-based businesses that lose time on back-and-forth messages.",
+  "result": "Leads book themselves, 24/7.",
+  "ex": {
+   "ctx": "Harakah Physiotherapy, Abdoun, Amman. A booking link sent by text.",
+   "lines": "b|Hi Mariam, it's Harakah Physiotherapy in Abdoun. Choose a time for your first knee assessment (45 minutes, JOD 35) here: (booking link)||n|New booking: Mariam Haddad, knee assessment, Tuesday at 6:00 pm with Dr. Tarek. His Google Calendar is updated.||b|You're booked, Mariam: Tuesday at 6:00 pm with Dr. Tarek, Harakah Physiotherapy, 3rd floor. Please bring any X-rays. To change the time: (reschedule link)",
+   "res": "Mariam booked at 11 pm without a phone call, and the slot appeared in Dr. Tarek's calendar straight away."
+  }
+ },
+ {
+  "n": 5,
+  "g": "core",
+  "name": "No-Show Prevention",
+  "tag": "Make booked appointments actually happen.",
+  "what": "Automatic confirmations and reminders by text and email, with one-tap confirm or reschedule, so more bookings turn into real visits.",
+  "how": [
+   "A booking triggers an immediate confirmation.",
+   "Reminders go out before the appointment.",
+   "The customer confirms or reschedules in one tap."
+  ],
+  "inc": [
+   "Confirmation and reminder sequences",
+   "One-tap confirm or reschedule",
+   "Same-day nudges",
+   "No-show tracking"
+  ],
+  "best": "Clinics, dental practices, spas and any scheduled service.",
+  "result": "More bookings become real visits.",
+  "ex": {
+   "ctx": "Nawwar Dental Clinic, Al Naeem, Jeddah. The day before an appointment, by text.",
+   "lines": "b|Reminder from Nawwar Dental Clinic: your cleaning with Dr. Amal is tomorrow, Wednesday, at 11:00 am. Confirm it, or choose another time, in one tap: (confirm link)||n|Khalid Al-Harbi confirmed tomorrow's 11:00 am cleaning with Dr. Amal.||b|Thank you, Khalid. See you tomorrow at 11:00. Parking is free behind the clinic.",
+   "res": "Khalid confirmed in one tap. Anyone who needs another time picks it from the same link."
+  }
+ },
+ {
+  "n": 6,
+  "g": "core",
+  "name": "Cancellation & Rescheduling",
+  "tag": "Turn a cancellation into a new appointment.",
+  "what": "Makes rebooking effortless so a cancellation doesn't mean a lost customer or an empty slot.",
+  "how": [
+   "The customer cancels or asks to move their time.",
+   "Gotya sends a rebooking link with the next open slots.",
+   "If they don't rebook, a follow-up sequence reaches out."
+  ],
+  "inc": [
+   "Easy self-service rescheduling link",
+   "Next-available-slot offers",
+   "Follow-up for unrebooked customers",
+   "Cancellation reason tagging"
+  ],
+  "best": "Any business with scheduled appointments or consultations.",
+  "result": "Fewer lost customers and fewer empty slots.",
+  "ex": {
+   "ctx": "Ward Beauty Lounge, Salmiya, Kuwait. A customer cancels online.",
+   "lines": "b|Hi Dina, your Thursday 3:00 pm gel manicure with Sara at Ward Beauty Lounge is cancelled. Would you like a new time? Sara is free on Friday at 1:00 pm and Sunday at 4:00 pm. Book here: (booking link)||n|Dina rebooked: Sunday at 4:00 pm, gel manicure (KWD 12) with Sara.||b|You're booked for Sunday at 4:00 pm with Sara. See you at Ward, Salmiya.",
+   "res": "Dina rebooked for Sunday within the hour, without a call from reception, and her Thursday slot went back on the online calendar."
+  }
+ },
+ {
+  "n": 7,
+  "g": "core",
+  "name": "Lead Reactivation",
+  "tag": "Earn revenue from leads you already paid for.",
+  "what": "Wakes up past leads and customers in your database who've explicitly agreed to hear from you, with timed win-back campaigns.",
+  "how": [
+   "Your contacts are segmented by history and last activity.",
+   "A timed text and email campaign goes out.",
+   "Replies are routed straight to booking."
+  ],
+  "inc": [
+   "Database segmentation",
+   "Timed win-back campaigns",
+   "Reply handling and routing",
+   "Campaign reporting"
+  ],
+  "best": "Businesses with an existing list of old leads or past customers.",
+  "result": "Old contacts become new conversations.",
+  "ex": {
+   "ctx": "Qudra Fitness, West Bay, Doha. A former member who explicitly agreed to hear from Qudra.",
+   "lines": "b|Hi Omar, it's Qudra Fitness in West Bay. We've missed you since March. This month, returning members get the first week free and a 3-month plan for QAR 1,080 instead of QAR 1,350. Shall we save you a place in Coach Majed's 7:00 pm class? Reply STOP to opt out.||c|Yes, Monday please||t|Done, Omar. Monday at 7:00 pm with Coach Majed. Your locker will be ready.",
+   "res": "Omar is back on Monday's class list after one well-timed message."
+  }
+ },
+ {
+  "n": 8,
+  "g": "core",
+  "name": "Reputation",
+  "tag": "Build the online reputation that wins trust.",
+  "what": "Asks every customer who explicitly agreed to hear from you for an honest review at the right moment, and gives anyone with a problem a direct line to you.",
+  "how": [
+   "A completed visit or job triggers a review request to every customer who explicitly agreed to hear from you.",
+   "Each request has a one-tap link to leave a public review.",
+   "Customers can also send private feedback straight to your team, and problems alert you right away so you can make it right."
+  ],
+  "inc": [
+   "Automated review requests to every customer who explicitly agreed to hear from you",
+   "One-tap review links",
+   "Private feedback channel, offered alongside public reviews, never instead of them",
+   "Review tracking"
+  ],
+  "best": "Local businesses that rely on online reviews to win new customers.",
+  "result": "More reviews and stronger trust online.",
+  "ex": {
+   "ctx": "Zaatar Lane Restaurant, Gemmayzeh, Beirut. After dinner, to a guest who explicitly agreed to hear from the restaurant.",
+   "lines": "b|Thank you for dinner at Zaatar Lane last night, Laila. How was it? Leave a Google review here: (review link). Or tell our manager, Rami, privately: (feedback link). Reply STOP to opt out.||n|New 5-star Google review from Laila, mentioning the mixed grill and the service.",
+   "res": "Every guest who explicitly agreed to hear from Zaatar Lane gets the same request, with the Google review and private feedback offered side by side."
+  }
+ },
+ {
+  "n": 9,
+  "g": "core",
+  "name": "Referral",
+  "tag": "Turn your best customers into your best sales team.",
+  "what": "Asks satisfied customers who explicitly agreed to hear from you for introductions at the right moment and follows up fast with referred people who share their details and ask to be contacted.",
+  "how": [
+   "A happy customer is identified after a good outcome.",
+   "They receive an easy referral ask and share link.",
+   "Referred people who ask to be contacted get a fast, personal follow-up."
+  ],
+  "inc": [
+   "Automated referral requests to customers who explicitly agreed to hear from you",
+   "Easy share links",
+   "Referral tracking",
+   "Fast follow-up when referred people ask to be contacted"
+  ],
+  "best": "Relationship-driven businesses with loyal customers.",
+  "result": "A steady flow of warm introductions.",
+  "ex": {
+   "ctx": "Rawasi Auto Care, Mussafah, Abu Dhabi. A happy customer who explicitly agreed to hear from Rawasi.",
+   "lines": "b|Thanks for the kind words, Karim. If a friend needs a service at Rawasi Auto Care, share this link: they get 15% off their first service, and you get AED 100 credit. (share link) Reply STOP to opt out.||n|New referral from Karim's link: Salma Nasser, 2019 sedan, asked to be contacted about a 40,000 km service.||t|Hi Salma, thanks for getting in touch through Karim's link. Your 15% discount is applied. Is Tuesday or Wednesday morning better for you?",
+   "res": "The referral is tracked to Karim for his AED 100 credit, and Salma hears back within the hour because she asked to be contacted."
+  }
+ },
+ {
+  "n": 10,
+  "g": "ai",
+  "name": "AI Cancellation & No-Show Recovery",
+  "tag": "An AI assistant that rebooks customers before the slot is lost.",
+  "what": "Reacts the moment a customer cancels or misses an appointment, talks to them by text in natural language, and rebooks them automatically. It understands replies like “can't make it, next week?” and offers the best open times.",
+  "how": [
+   "A cancellation or no-show is detected from the calendar or a customer reply.",
+   "The AI sends a friendly, personalized message and captures the reason.",
+   "It offers the best open times, books the new slot and updates the calendar and CRM. If there is no reply, it follows up on a timed cadence and alerts your team."
+  ],
+  "inc": [
+   "AI conversational rebooking",
+   "Reason capture and tagging",
+   "Smart follow-up cadence",
+   "Optional waitlist offer for the freed slot",
+   "No-show and rebook reporting"
+  ],
+  "best": "Med spas, dental and vet clinics, and any appointment-based business.",
+  "result": "Fewer lost appointments and recovered revenue."
+ },
+ {
+  "n": 11,
+  "g": "ai",
+  "name": "AI Conversation Assistant",
+  "tag": "Answers messages 24/7, in your brand's tone.",
+  "what": "An AI assistant that replies to text messages, website chat and social DMs around the clock. It answers common questions from your own knowledge base, qualifies the person and books the appointment.",
+  "how": [
+   "A message arrives on any connected channel.",
+   "The AI answers using your services, hours, FAQs and policies.",
+   "It books the appointment or hands the chat to a human with full context."
+  ],
+  "inc": [
+   "Text, web chat and social DM coverage",
+   "Knowledge base set up with you",
+   "Lead qualification built in",
+   "Human handoff and alerts"
+  ],
+  "best": "Businesses that get inquiries outside working hours or in high volume.",
+  "result": "Common questions get answered any time; anything else goes straight to your team."
+ },
+ {
+  "n": 12,
+  "g": "ai",
+  "name": "AI Voice Receptionist",
+  "tag": "Answers calls 24/7 so callers aren't sent to voicemail.",
+  "what": "Answers incoming calls with a natural-sounding AI voice, handles common questions, collects the caller's details and books appointments directly into your calendar. Urgent calls can be transferred to your team. It runs on a phone number connected through our platform, and numbers aren't available in every country. We test Arabic calls on your number before launch.",
+  "how": [
+   "A call comes in and the AI answers immediately.",
+   "It handles questions, captures details and books a time.",
+   "A summary and transcript are saved to the contact record."
+  ],
+  "inc": [
+   "24/7 call answering",
+   "Appointment booking by voice",
+   "Call transfer rules for urgent calls",
+   "Call summaries and transcripts"
+  ],
+  "best": "Clinics, dealerships and service businesses with busy phone lines.",
+  "result": "Calls get answered and logged, day and night."
+ },
+ {
+  "n": 13,
+  "g": "ai",
+  "name": "AI Appointment Setter",
+  "tag": "Turns new inquiries into booked appointments automatically.",
+  "what": "Engages new leads the moment they arrive, asks qualifying questions, handles common objections and books the qualified ones into your calendar, passing your team clear notes.",
+  "how": [
+   "A new lead enters the system.",
+   "The AI starts a conversation and qualifies the lead.",
+   "It books the appointment and writes a summary for your team."
+  ],
+  "inc": [
+   "Instant lead engagement",
+   "Qualification and objection handling",
+   "Direct calendar booking",
+   "Conversation summaries"
+  ],
+  "best": "Sales teams, dealerships and consultation-based businesses.",
+  "result": "More qualified appointments with no manual chasing."
+ },
+ {
+  "n": 14,
+  "g": "ai",
+  "name": "AI Waitlist & Open-Slot Filler",
+  "tag": "Fills last-minute gaps in your schedule.",
+  "what": "When a slot opens up, the AI messages people on your waitlist and customers who explicitly agreed to hear about openings, and gives the slot to the first person who confirms.",
+  "how": [
+   "A cancellation or gap opens a slot.",
+   "The AI offers it by text to waitlisted customers and others who explicitly agreed to hear about openings.",
+   "The first to confirm is booked and the others are told it's taken."
+  ],
+  "inc": [
+   "Waitlist management",
+   "Matching by service and availability",
+   "First-come, first-confirmed booking",
+   "Open-slot reporting"
+  ],
+  "best": "Busy clinics, salons, spas and service businesses.",
+  "result": "Fewer empty chairs and treatment rooms."
+ },
+ {
+  "n": 15,
+  "g": "ai",
+  "name": "AI Review & Reputation Assistant",
+  "tag": "More reviews and timely replies, with less effort.",
+  "what": "Sends review requests at the right time after each visit to customers who explicitly agreed to hear from you, drafts replies to new reviews for your approval, and alerts you to negative feedback so you can respond quickly.",
+  "how": [
+   "After every visit, a review request goes out at the right time to customers who explicitly agreed to hear from you.",
+   "New reviews are summarized with a suggested reply.",
+   "Negative feedback creates an alert for your team."
+  ],
+  "inc": [
+   "Timed review requests",
+   "AI-drafted review replies for approval",
+   "Negative feedback alerts",
+   "Sentiment overview"
+  ],
+  "best": "Local businesses competing on online reputation.",
+  "result": "A stronger reputation with less manual work."
+ },
+ {
+  "n": 16,
+  "g": "ai",
+  "name": "AI Reporting Assistant",
+  "tag": "Plain-English insight into what's working.",
+  "what": "Sends a clear weekly report of your leads, response times, bookings, no-shows recovered and reviews received, and uses AI to summarise your dashboard with practical suggestions on where to improve.",
+  "how": [
+   "Gotya collects activity from all your systems into one dashboard.",
+   "The AI summarises the dashboard in plain language and suggests where to improve.",
+   "A report with your key numbers arrives by email every week."
+  ],
+  "inc": [
+   "Weekly report by email",
+   "Lead, booking and response metrics",
+   "Recovered no-shows and cancellations",
+   "AI summary with suggested improvements"
+  ],
+  "best": "Owners and managers who want visibility without digging through dashboards.",
+  "result": "You can see what's working, every week."
+ },
+ {
+  "n": 17,
+  "g": "growth",
+  "name": "Loyalty Program System",
+  "tag": "Reward repeat customers and give them a reason to return.",
+  "what": "Tracks every visit and purchase, awards points or rewards automatically, and tells customers who explicitly agreed to hear from you as they earn and unlock them.",
+  "how": [
+   "A customer completes a visit or purchase.",
+   "Points or visits are added automatically and the customer is notified.",
+   "Reward and expiry reminders, sent only to customers who explicitly agreed to hear from you, bring them back to redeem."
+  ],
+  "inc": [
+   "Points or visit-based reward rules",
+   "Automatic reward and milestone messages for customers who explicitly agreed to hear from you",
+   "Redemption tracking",
+   "VIP tiers, and birthday rewards for customers who explicitly agreed to hear from you"
+  ],
+  "best": "Salons, spas, clinics and any repeat-visit business.",
+  "result": "More repeat visits and higher customer lifetime value.",
+  "ex": {
+   "ctx": "Bunn Corner Café, Jabal Amman. A customer who explicitly agreed to hear from the café.",
+   "lines": "b|Hi Nadia, it's Bunn Corner. You have 9 of 10 stamps. Your next visit earns a free drink of your choice. Reply STOP to opt out.||cf|Great, I'll come by tomorrow||b|Stamp 10 added. Your free drink is waiting at any Bunn Corner branch for 30 days.",
+   "res": "Stamps are added automatically, and the reminders bring Nadia back for her tenth stamp and then her free drink."
+  }
+ },
+ {
+  "n": 18,
+  "g": "growth",
+  "name": "Social Media Lead Capture System",
+  "tag": "Turn social media interest into leads in your CRM.",
+  "what": "Captures leads from lead-form ads on Facebook, Instagram, TikTok and LinkedIn, and from Instagram and Facebook messages, drops them straight into your CRM and replies instantly.",
+  "how": [
+   "Someone submits a lead form on a social ad, messages you on Instagram or Facebook, or comments on a post you published through our scheduler.",
+   "Their details are captured in your CRM, tagged by source, and an instant reply goes out.",
+   "Your team is alerted and the lead moves into follow-up or booking."
+  ],
+  "inc": [
+   "Lead-form ads on Facebook, Instagram, TikTok and LinkedIn",
+   "Instagram and Facebook messages, and comments on posts published through our scheduler",
+   "Source tagging and attribution",
+   "Instant reply and team alerts"
+  ],
+  "best": "Businesses that get inquiries from Instagram, Facebook and social ads.",
+  "result": "Social media interest becomes trackable leads.",
+  "ex": {
+   "ctx": "Sharfa Properties, Sheikh Zayed City, Giza. A Facebook lead ad.",
+   "lines": "n|New lead from the Facebook ad 'Ready-to-move 2-bedroom apartments': Tamer Fouad, budget EGP 4 to 5 million, wants to move within 6 months.||b|Hi Tamer, it's Sharfa Properties. Thanks for your interest in our ready-to-move 2-bedroom apartments in Sheikh Zayed, from EGP 4.2 million. When should our consultant, Rana, call you: today or tomorrow?||c|Tomorrow morning||n|Call Tamer tomorrow between 10 am and 12 pm. Source: Facebook lead ad. Assigned to Rana.",
+   "res": "The lead landed in Sharfa's CRM tagged by source and budget, got a reply within a minute, and Rana knows when to call."
+  }
+ },
+ {
+  "n": 19,
+  "g": "growth",
+  "name": "Membership Management System",
+  "tag": "Run members, plans and renewals without the admin.",
+  "what": "Handles sign-ups, access and renewals for memberships and subscriptions, with automatic reminders and failed-payment follow-up.",
+  "how": [
+   "A customer signs up for a membership plan.",
+   "Payment, access and welcome messages are handled automatically.",
+   "Renewal reminders and failed-payment follow-up keep members active, and upgrade offers go only to members who explicitly agreed to receive them."
+  ],
+  "inc": [
+   "Plan and tier setup",
+   "Member status and access tracking",
+   "Renewal reminders",
+   "Failed-payment follow-up"
+  ],
+  "best": "Gyms, clubs, wellness studios and subscription-based businesses.",
+  "result": "Steady recurring revenue with less admin.",
+  "ex": {
+   "ctx": "Mizan Pilates Studio, Seef, Manama. A monthly membership payment fails.",
+   "lines": "b|Hi Fares, it's Mizan Pilates. Your monthly membership payment of BHD 45 didn't go through. You can pay here: (payment link). Your classes stay booked for 3 more days.||c|Paid, thanks||b|Payment received, thank you. Your membership is active until 1 January, and Thursday's class is still yours.",
+   "res": "The payment was recovered without anyone at the front desk chasing it, and Fares kept his class."
+  }
+ },
+ {
+  "n": 20,
+  "g": "growth",
+  "name": "Online Course Automation System",
+  "tag": "Sell, deliver and support online courses on autopilot.",
+  "what": "Automates enrollment, course access, scheduled lessons and student follow-up so your course runs without manual work.",
+  "how": [
+   "A student buys or enrolls in your course.",
+   "Access is granted instantly and lessons are released on schedule.",
+   "Progress nudges and reminders keep students engaged, and upsell offers go only to students who explicitly agreed to receive them."
+  ],
+  "inc": [
+   "Enrollment and instant access",
+   "Scheduled lesson delivery",
+   "Progress reminders and nudges",
+   "Completion follow-up and upsell offers for students who explicitly agreed to receive them"
+  ],
+  "best": "Coaches, trainers, educators and experts who sell courses.",
+  "result": "Enrollment, lessons and follow-up run without manual work.",
+  "ex": {
+   "ctx": "Mawqed Cooking Academy, Amman. An online cooking course of 6 lessons for JOD 49. A new student enrolls.",
+   "lines": "b|Welcome to Mawqed Cooking Academy, Yasmin. Lesson 1 of Levantine Home Cooking, on mezze basics, is ready: (course link). Lesson 2, on stuffed vegetables, opens on Thursday.||b|Lesson 2 is open, Yasmin. You've finished 1 of 6 lessons. Continue here: (course link)",
+   "res": "Course access, the release of each new lesson and progress reminders run on their own."
+  }
+ },
+ {
+  "n": 21,
+  "g": "growth",
+  "name": "Quote & Estimate Follow-Up System",
+  "tag": "Stop losing jobs after the quote goes out.",
+  "what": "Sends quotes and estimates quickly and follows up automatically until the customer accepts, asks a question or says no.",
+  "how": [
+   "A quote or estimate is sent by text and email.",
+   "Timed reminders follow, with an easy way to accept or reply.",
+   "Your team is alerted on replies, and accepted quotes move to booking."
+  ],
+  "inc": [
+   "Quote delivery by text and email",
+   "Timed follow-up sequences",
+   "One-tap accept or reply",
+   "Won and lost tracking"
+  ],
+  "best": "Contractors, home services, installers and any business that quotes jobs.",
+  "result": "More quotes turn into booked jobs.",
+  "ex": {
+   "ctx": "Coolpath Air Conditioning, Hawalli, Kuwait. A quote sent on Sunday.",
+   "lines": "b|Hi Waleed, it's Coolpath Air Conditioning. Here is your quote for supplying and installing two 2-ton split units: KWD 520, including copper piping and a 2-year warranty: (quote link). You can accept it online or reply with any question.||b|Hi Waleed, any questions about the quote? Our installation team can come as early as Saturday.||c|Can you do Saturday morning?||t|Yes, Saturday at 9:00 am is booked. Our technician, Anil, will call 30 minutes before he arrives.",
+   "res": "The quote didn't go cold, and Waleed's reply reached Coolpath's team in the shared inbox."
+  }
+ },
+ {
+  "n": 22,
+  "g": "growth",
+  "name": "Customer Retention System",
+  "tag": "Keep customers coming back before they drift away.",
+  "what": "Stays in touch after the first visit with timed check-ins and service reminders, and sends win-back offers to customers who go quiet. All of these go only to customers who explicitly agreed to hear from you.",
+  "how": [
+   "Customers are tracked by their last visit or purchase.",
+   "Check-ins, reminders and offers go out automatically, only to customers who explicitly agreed to receive them.",
+   "Customers who go quiet and have explicitly agreed to hear from you enter a win-back sequence that leads to booking."
+  ],
+  "inc": [
+   "Post-visit check-ins",
+   "Service and rebooking reminders",
+   "Inactivity triggers and win-back offers",
+   "Retention reporting"
+  ],
+  "best": "Businesses that rely on repeat customers and ongoing service.",
+  "result": "Fewer customers lost and more repeat revenue.",
+  "ex": {
+   "ctx": "Miraa Car Care, Al Khobar. 30 days after the last visit, to a customer who explicitly agreed to hear from Miraa.",
+   "lines": "b|Hi Adel, it's Miraa Car Care. It's been a month since your last full wash. Book this week and the interior clean is free (worth SAR 60): (booking link). Reply STOP to opt out.||n|Adel booked Saturday at 10:00 am: full wash with a free interior clean.",
+   "res": "A regular customer came back before he drifted to another car wash."
+  }
+ },
+ {
+  "n": 23,
+  "g": "growth",
+  "name": "Customer Onboarding System",
+  "tag": "Give every new customer a smooth, confident start.",
+  "what": "Guides new customers through their first days with welcome messages, forms, clear instructions and first-appointment booking.",
+  "how": [
+   "A new customer signs up or books.",
+   "A welcome message, intake forms and clear next steps are sent.",
+   "Check-ins confirm they are set up, and your team is told about any gaps."
+  ],
+  "inc": [
+   "Welcome messages",
+   "Intake forms and document collection",
+   "Step-by-step onboarding sequence",
+   "Team tasks for incomplete steps"
+  ],
+  "best": "Clinics, agencies, coaches and service businesses with a setup phase.",
+  "result": "A faster start, fewer questions and happier customers.",
+  "ex": {
+   "ctx": "Sutoor Accounting, Business Bay, Dubai. A new client signs on, by email.",
+   "lines": "b|Welcome to Sutoor Accounting, Dalia. Before our first meeting, please fill in this 10-minute intake form and have your trade license and last VAT return ready: (form link). Then pick a time for your first call with Ahmed: (booking link)||n|Dalia Saleh completed the intake form and booked her first call with Ahmed for Monday at 10:00 am.",
+   "res": "Dalia knew exactly what to do next, and Ahmed had her details before the first call."
+  }
+ },
+ {
+  "n": 24,
+  "g": "growth",
+  "name": "Email Marketing Automation System",
+  "tag": "Stay in front of subscribers with emails that send themselves.",
+  "what": "Builds automated email campaigns, newsletters and sequences for contacts who've explicitly agreed to hear from you, segmented by customer behavior and sent at the right time.",
+  "how": [
+   "Contacts are segmented by interest, status and activity.",
+   "Welcome flows, nurture sequences and broadcasts send automatically.",
+   "Opens, clicks and replies are tracked and trigger the next step."
+  ],
+  "inc": [
+   "Branded email templates",
+   "Welcome and nurture sequences",
+   "Segmentation and tagging",
+   "Open and click reporting"
+  ],
+  "best": "Any business with a list to nurture, promote and sell to.",
+  "result": "Consistent email marketing without the manual sending.",
+  "ex": {
+   "ctx": "Nakhla Home Furniture, Maarif, Casablanca. The monthly newsletter to subscribers who explicitly agreed to receive it.",
+   "lines": "b|New at Nakhla Home this month: three sofas made for small living rooms, all under 2 meters wide, from MAD 6,900. See them here: (link). You can unsubscribe at any time: (unsubscribe link)||c|Is the grey one available in blue?||t|Yes, in navy and green. We can hold one for you at our Maarif showroom until Saturday.",
+   "res": "Replies to the newsletter landed in Nakhla's inbox, so the showroom team could answer and make the sale."
+  }
+ },
+ {
+  "n": 25,
+  "g": "growth",
+  "name": "SMS Marketing Automation System",
+  "tag": "Reach subscribers where they read first.",
+  "what": "Sends automated and one-off text campaigns, such as offers, reminders and announcements, to segments of contacts who've explicitly agreed to hear from you, with replies handled in your inbox.",
+  "how": [
+   "Contacts are segmented and consent is tracked.",
+   "Campaigns and automated sequences go out by text on schedule.",
+   "Replies land in your inbox and interested customers are routed to booking."
+  ],
+  "inc": [
+   "Text campaigns and sequences",
+   "Segmentation by tag",
+   "Opt-out and consent handling",
+   "Click and reply tracking"
+  ],
+  "best": "Local businesses with promotions, reminders or time-sensitive offers.",
+  "result": "Timely messages that drive replies and bookings.",
+  "ex": {
+   "ctx": "Hilwa Sweets, Tla'a Al Ali, Amman. A text offer to customers who explicitly agreed to receive offers.",
+   "lines": "b|Hilwa Sweets: fresh kunafa today until 8:00 pm, JOD 7 a tray. Order ahead and skip the queue: (order link). Reply STOP to opt out.||c|Can I order 2 trays for 6:00 pm?||t|Yes, 2 trays will be ready at 6:00 pm under your name, Ziad.",
+   "res": "The offer reached only subscribers, and replies were handled in Hilwa's inbox."
+  }
+ },
+ {
+  "n": 26,
+  "g": "growth",
+  "name": "Unified Inbox",
+  "tag": "Every conversation, one place, one team.",
+  "what": "Brings texts, emails, website chat, social DMs and call activity into a single inbox so your team can reply to every conversation without switching apps.",
+  "how": [
+   "Messages arrive from every connected channel.",
+   "They land in one inbox with the full contact history alongside.",
+   "Your team replies from one place and assigns each conversation to the right person."
+  ],
+  "inc": [
+   "Text, email, chat and social DM channels",
+   "Full contact history",
+   "Conversation assignment",
+   "Unread alerts and internal notes"
+  ],
+  "best": "Teams that juggle several channels and want every conversation in one place.",
+  "result": "One inbox, so messages don't slip between apps.",
+  "ex": {
+   "ctx": "Khuzama Family Clinic, Sharjah. One morning at reception, two channels in one inbox.",
+   "lines": "c@Instagram|Are you open on Sunday?||t|Yes, Khuzama Family Clinic is open on Sunday from 10:00 am to 6:00 pm.||cf@WhatsApp|Can I move my appointment with Dr. Ghada to 4:00 pm today?||t|Done, Asma. You're with Dr. Ghada at 4:00 pm today.",
+   "res": "Khuzama's reception answered Instagram and WhatsApp from one screen, with each patient's history beside the chat."
+  }
+ },
+ {
+  "n": 27,
+  "g": "growth",
+  "name": "Task Management System",
+  "tag": "Keep follow-ups assigned, tracked and on time.",
+  "what": "Creates tasks and reminders automatically from what happens in your pipeline, such as new leads, bookings and replies, and assigns them to the right team member.",
+  "how": [
+   "A trigger fires, such as a new lead, a booking or an unanswered message.",
+   "A task is created and assigned with a due date.",
+   "Reminders and overdue alerts keep the work moving until it is done."
+  ],
+  "inc": [
+   "Automatic task creation",
+   "Assignment and due dates",
+   "Reminders and overdue alerts",
+   "Task status tracking"
+  ],
+  "best": "Teams where several people handle leads, jobs and follow-ups.",
+  "result": "Follow-ups get assigned, tracked and done.",
+  "ex": {
+   "ctx": "Sadaf Bay Realty, The Pearl, Doha. A new lead arrives at 5:10 pm.",
+   "lines": "n|New task for Hassan: call Latifa Al-Kuwari about the 3-bedroom apartment at The Pearl (QAR 3.1 million). Due today by 6:00 pm.||n|Reminder: Hassan's task is 30 minutes overdue. Manager notified.||n|Task done: Hassan called Latifa and booked a viewing for Thursday at 5:00 pm.",
+   "res": "Every lead became a task with an owner and a deadline, so none was forgotten."
+  }
+ }
+]

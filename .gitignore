@@ -1,0 +1,8 @@
+node_modules/
+source/site/
+shots/
+r12_shots/
+r14_shots/
+r15_shots/
+svc_flow/
+*.log

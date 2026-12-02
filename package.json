@@ -1,0 +1,16 @@
+{
+  "name": "gotya-mena-services-page",
+  "private": true,
+  "type": "module",
+  "description": "Gotya MENA services page (gotyamena.com/services/): built files, source and test suites",
+  "scripts": {
+    "build": "cd source/build/services && python3 build_services.py",
+    "check-ar": "cd source/build/services && python3 check_ar.py",
+    "test": "for t in r15b_text r15_page r15_box r15_nits r15_onboard r15_dialog r15_flow r15_fixcheck; do node tests/$t.mjs ${BASE_URL:-https://gotyamena.com} || exit 1; done"
+  },
+  "devDependencies": {
+    "axe-core": "4.14.1",
+    "html-validate": "9.7.2",
+    "playwright": "1.63.0"
+  }
+}
