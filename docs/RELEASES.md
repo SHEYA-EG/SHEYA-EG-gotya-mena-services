@@ -63,3 +63,11 @@ The services files are listed per release below. Every release followed the same
 - **Review:** `reviews/round-14.md` PASS.
 - **Live suites on gotyamena.com:** 391/391.
 - **Rollback:** promote `dpl_9nuchEKvecPuPD4m7sNqunSbRkYo` (home page only, no /services).
+
+## Round 16 (4 Dec 2026): name change to "Gotya MENA"
+- Owner instruction: "gotya mena only. Remove anything that has gotya systems".
+- Services EN/AR: the copyright footer now reads "Gotya MENA". Home page (not in this repo): title, meta description, og:title, hero line, comparison header, FAQ question, footer.
+- Files: services/index.html 6206e77e49a7d48c772b6ebf986f17d0a0e87934; services/ar/index.html 20fe710c45958390fe67028e7dcbd2253206a4b6; home index.html 6409aaa079e2a603b3dec75a98d6401a24e9f181. JS unchanged.
+- Gates: local suites 423/423 and audits; staging dpl_14eE9KSChyRE2RpGrnyopzZs9c4K byte-verified; independent review FAIL (a hidden `Gotya&nbsp;Systems` in the home FAQ), fixed, re-review PASS; owner approval 4 Dec 03:50.
+- Production: dpl_RUeR1yR5FhKskiE5eVYpTeubdYfd. Live suites 423/423; audits EN 13/13, AR 13/13.
+- Lesson: name checks must also match `&nbsp;` and U+00A0.

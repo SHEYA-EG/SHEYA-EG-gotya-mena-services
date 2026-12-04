@@ -7,14 +7,14 @@ The page clients see after signing up, while they wait for their onboarding call
 The page shows:
 - a big headline ("While you wait, see what more you can have")
 - the client's name and a countdown to their call (only when their link carries them)
-- the 27 Gotya systems, each with a full sample setup
+- the 27 Gotya MENA systems, each with a full sample setup
 - 8 AI agents we can add
 - a "My call list" the client builds with the + buttons
 - what happens on the onboarding call
 
 It is reached by link only. It is not in the site menu, and search engines are told not to index it (`<meta name="robots" content="noindex">`).
 
-**Current version:** round 15b, released 2 Dec 2026 as Vercel production deployment `dpl_CGnNTPnHhysU7XCZxgxd8QRyfwqu` in project `gotya-systems`. The home page was not changed. Release history and rollback are in [docs/RELEASES.md](docs/RELEASES.md).
+**Current version:** round 16, released 4 Dec 2026 as Vercel production deployment `dpl_RUeR1yR5FhKskiE5eVYpTeubdYfd` (project id `prj_1CliE1ywe8IpwaXByldiW68jytNR`). Change: the company name now reads "Gotya MENA" everywhere (footer on both services pages; 7 places on the home page, which is not in this repo). Previous: round 15b `dpl_CGnNTPnHhysU7XCZxgxd8QRyfwqu` (rollback target). See docs/RELEASES.md.
 
 ## Connecting it to the sign-up flow
 
